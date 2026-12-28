@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.glb binary
+*.png binary
+# Keep the original line endings of the reviewed terrain file on checkout.
+src/scene/shihuDem.ts text eol=crlf

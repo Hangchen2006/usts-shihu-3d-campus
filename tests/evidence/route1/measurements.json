@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-28",
+  "platform": "Windows 11, Playwright, ANGLE SwiftShader, 1440x900",
+  "asset": "index-FDsoldwH.js",
+  "unit": "bytes after CDP HeapProfiler.collectGarbage",
+  "env": "Warm up, then 6 cycles: surroundings off/on, golden, morning, day. Check handles against initial each cycle.",
+  "route": "Warm up, then 6 route/roam cycles. Check handles against initial at end.",
+  "results": [
+    {
+      "browser": "Chrome 159.0.8154.113",
+      "env": {
+        "initial": {
+          "heapBytes": 10658276,
+          "handles": {
+            "Buffer": 353,
+            "Texture": 23,
+            "VertexArray": 445,
+            "Framebuffer": 46,
+            "Renderbuffer": 0,
+            "Program": 34
+          }
+        },
+        "samples": [
+          10801636,
+          10861040,
+          10963360,
+          10979916,
+          10994296,
+          11020112
+        ]
+      },
+      "route": {
+        "before": {
+          "heapBytes": 11047048,
+          "handles": {
+            "Buffer": 353,
+            "Texture": 23,
+            "VertexArray": 445,
+            "Framebuffer": 46,
+            "Renderbuffer": 0,
+            "Program": 34
+          }
+        },
+        "after": {
+          "heapBytes": 11235984,
+          "handles": {
+            "Buffer": 353,
+            "Texture": 23,
+            "VertexArray": 445,
+            "Framebuffer": 46,
+            "Renderbuffer": 0,
+            "Program": 34
+          }
+        }
+      }
+    },
+    {
+      "browser": "Edge 159.0.4402.78",
+      "env": {
+        "initial": {
+          "heapBytes": 10460440,
+          "handles": {
+            "Buffer": 353,
+            "Texture": 23,
+            "VertexArray": 445,
+            "Framebuffer": 46,
+            "Renderbuffer": 0,
+            "Program": 34
+          }
+        },
+        "samples": [
+          10602292,
+          10664236,
+          10764856,
+          10782668,
+          10798088,
+          10823920
+        ]
+      },
+      "route": {
+        "before": {
+          "heapBytes": 10841472,
+          "handles": {
+            "Buffer": 353,
+            "Texture": 23,
+            "VertexArray": 445,
+            "Framebuffer": 46,
+            "Renderbuffer": 0,
+            "Program": 34
+          }
+        },
+        "after": {
+          "heapBytes": 11057568,
+          "handles": {
+            "Buffer": 353,
+            "Texture": 23,
+            "VertexArray": 445,
+            "Framebuffer": 46,
+            "Renderbuffer": 0,
+            "Program": 34
+          }
+        }
+      }
+    }
+  ]
+}
