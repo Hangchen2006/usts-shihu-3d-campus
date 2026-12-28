@@ -52,6 +52,9 @@ assert.deepEqual(readdirSync('public'),['campus.svg'])
 assert.deepEqual(readdirSync('dist').sort(),['THIRD_PARTY.md','assets','campus.svg','index.html'])
 const files=['dist/index.html','dist/campus.svg','dist/THIRD_PARTY.md']
 const software=read('dist/THIRD_PARTY.md')
+assert.ok(software.includes('MIT OR Apache-2.0'))
+for (const file of ['LICENSE-MIT','LICENSE-APACHE'])
+  assert.ok(software.includes(read(file).trim()),'缺少自有代码许可文本 '+file)
 for (const name of ['react','react-dom','scheduler','lucide-react','three'])
   assert.ok(software.includes('## '+name+' - '), '缺少软件声明 '+name)
 let glbs=0
@@ -75,6 +78,7 @@ for(const notice of Object.values(demNotice)) {
   assert.ok(bundle.includes(notice),'站点缺少 WorldDEM-30 声明')
 }
 assert.ok(bundle.includes('relation/5320064') && bundle.includes('SRC-004') && bundle.includes('SRC-005'))
+assert.ok(bundle.includes('https://github.com/Hangchen2006/usts-shihu-3d-campus'),'缺少衍生数据获取入口')
 console.log('PASS SRC-004 ODbL shoreline, SRC-005 WorldDEM-30 source, notices in README and site')
 const snapshots=['data/osm/shihu.json','data/osm/walk-review.json','data/derived/shihu.geojson','data/derived/mobility.json']
 for (const file of snapshots) {

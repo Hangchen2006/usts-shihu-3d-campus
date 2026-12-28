@@ -46,7 +46,7 @@ writeFileSync(dir+'/README.txt',`苏州科技大学石湖校区 · L1 本地交�
 “图层”可关闭默认开启的“周边山水（上方山与石湖）”。“画质”提供晴朗日间、黄金黄昏和清晨薄雾。低画质关闭远景林群与实时阴影。
 程序生成的 PBR 材质、多树种植被、水面反射与光影均为示意。周边地形和水位不用于测高、导航或通行判断。
 当前为 L1 轮廓模型，64 栋高度均未知，15 m 为展示参数。地表、树木、场地划线、外观、路宽与渠宽均为示意。
-25 栋有 OSM 标注名称，39 栋未命名。楼名均待校方复核。仅供本地使用，未发布或部署。
+25 栋有 OSM 标注名称，39 栋未命名。楼名均待校方复核。此包供本地预览。
 外部网页可能无法连接。可在 data/catalog.json 按编号查阅全部建筑、位置与来源，以 footprint_ref 对照 data/derived/shihu.geojson 中的 id。步道属性见 data/osm/walk-review.json。
 SRC-009 仅作校方公开文字线索，包内没有校方地图或图像。data/README.md 的 npm 命令和 CSV 路径适用于完整开发工程。
 
@@ -58,7 +58,7 @@ N31E120 地表数据按校园原点重采样为 65×55 网格，保存在 surrou
 ${demNotice.attribution}
 ${demNotice.disclaimer}
 ${demNotice.redistribution}
-第三方软件声明位于 site/THIRD_PARTY.md
+自有代码可任选 MIT 或 Apache-2.0，数据和模型除外。完整代码许可及第三方声明位于 site/THIRD_PARTY.md
 `)
 const target=resolve('artifacts/shihu-preview.zip')
 execFileSync('tar.exe',['-a','-cf',target,'-C',dir,'README.txt','serve.mjs','site','data'],{windowsHide:true})

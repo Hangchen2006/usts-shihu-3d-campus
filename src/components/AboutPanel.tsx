@@ -35,5 +35,7 @@ export function AboutPanel({ info }: { info: Overview }) {
     <a className="link" target="_blank" rel="noreferrer" href={demNotice.licenseUrl}>Copernicus WorldDEM-30 许可 <ExternalLink size={13}/></a>
     <p className="sourceIds">{demNotice.attribution}</p>
     <p>{demNotice.disclaimer}{demNotice.redistribution}</p>
+    <p>本项目为非官方演示。自有代码可任选 MIT 或 Apache-2.0，地理数据和模型不在代码许可范围内。</p>
+    <a className="link" target="_blank" rel="noreferrer" href="https://github.com/Hangchen2006/usts-shihu-3d-campus">源码、衍生数据及许可 <ExternalLink size={13}/></a>
   </div>
 }

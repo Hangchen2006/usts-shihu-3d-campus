@@ -1,6 +1,12 @@
 # 当前任务交接
 
-## 2026-12-28 · 最新交接 · Codex · T14 本地准备完成，未发布
+## 2026-12-28 · Codex · T14 获授权接续发布
+
+T14 IN_PROGRESS。用户确认在 Hangchen2006 名下新建公开仓库 `usts-shihu-3d-campus`，推送 `main`，部署 GitHub Pages，自有代码采用 MIT 或 Apache-2.0 双许可。接手时本地提交 `c4293da`，工作区干净，未配置远端。Codex 本时段维护 LICENSE 文件、README、许可及部署说明、站点声明、部署配置或独立发布分支、必要的构建检查、TASKS、PROGRESS 和 HANDOFF。验收以授权范围清楚、构建与测试通过、远端公开且哈希一致、线上子路径的网页与模型及声明实际可用为准。
+
+---
+
+## 2026-12-28 · 历史交接 · Codex · T14 本地准备完成，未发布
 
 T14 BLOCKED。用户指定公开仓库并委托命名，拟用 `usts-shihu-3d-campus`。已初始化本地 `main`，复现 8 个构建文件、9 个输入和生成文件，测试与检查详见 [PROGRESS](PROGRESS.md)。本机原始输出保存在 `.cache/t14/`，不入库。未变更应用、资产、模型、依赖或 T13 离线包。
 

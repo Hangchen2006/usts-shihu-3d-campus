@@ -74,7 +74,7 @@ npm.cmd run preview -- --host 127.0.0.1
 
 ## 来源与许可
 
-**项目自有代码暂未授予开源许可。** 校方原始资料、模型、地理数据、截图和第三方软件的权利分别处理。学校名称仅用于说明场景对象。详见[文件与许可范围](docs/redistribution.md)。
+**自有代码采用 [MIT](LICENSE-MIT) 或 [Apache-2.0](LICENSE-APACHE)，使用者任选其一。** 详见[代码授权范围](LICENSE.md)。校方原始资料、模型、地理数据、截图和第三方软件的权利分别处理。学校名称仅用于说明场景对象。详见[文件与许可范围](docs/redistribution.md)。
 
 Map data [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright)，依据 [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) 使用。校界为 [way/356387820](https://www.openstreetmap.org/way/356387820)，校内要素及步行标签由 Overpass 获取，对应 [来源表](data/sources.csv) 的 SRC-001、SRC-002、SRC-014。SRC-009 仅作文字核对线索。石湖水岸来自 [relation/5320064](https://www.openstreetmap.org/relation/5320064)（SRC-004），简化容差 20 m，显示时裁至周边网格。OSM 衍生数据库按相同许可提供，分发须保留署名、许可和衍生数据获取方式。未使用校方版权图片或商业底图。
 
@@ -84,7 +84,7 @@ produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defenc
 
 依法或受委托负责哥白尼计划的各组织，对 Copernicus WorldDEM-30 的任何使用均不承担责任。本项目未经数据提供方或计划机构背书。再分发时须保留署名与责任声明，并要求后续分发者遵守相同义务。
 
-网站部署与源码分发分开处理。对外提供网站前需核对地图审核、数据许可、署名和衍生数据获取方式。Vite 使用相对基址 `./`。仅将完整 `dist/` 交给静态 HTTP 服务，并确认子路径下的 JS、CSS、GLB 与第三方声明均可访问，模型以 `model/gltf-binary` 返回。不要将原始工作目录作为站点发布。
+构建生成的 `dist/THIRD_PARTY.md` 同时保留自有代码的两份许可全文和以下软件声明。对外使用前仍需按实际场景核对地图审核、数据许可、署名和衍生数据获取方式。
 
 | 直接依赖 | 用途 | 许可 |
 |---|---|---|
@@ -93,6 +93,12 @@ produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defenc
 | vite、@vitejs/plugin-react、@types/node、@types/react、@types/react-dom、@types/three | 构建与类型声明 | MIT |
 | csv-parse、polygon-clipping、@gltf-transform/core | CSV、边界裁剪与路面合并、GLB 导出 | MIT |
 | typescript、gltf-validator、playwright-core | 类型检查、模型校验、浏览器测试 | Apache-2.0 |
+
+## GitHub Pages
+
+源码分支为 `main`，网站发布分支为 `gh-pages`，服务目录为该分支根目录。项目路径是 `/usts-shihu-3d-campus/`，Vite 以 `./` 作为资源基址。两个分支分别维护，推送源码不会同步重建网站。
+
+更新站点时先在源码目录运行 `npm.cmd ci`、`npm.cmd run build`、`npm.cmd test`、`npm.cmd run audit:local` 和浏览器回归。检查来源与可再分发权限。发布分支仅放经过核对的 `dist/` 内容与空的 `.nojekyll`，不上传整个工作目录。按正常提交更新该分支，保留历史。等待 Pages 构建完成后核对线上首页、样式、脚本、许可文件和模型的 HTTP 状态及字节。确认 GLB 以 `model/gltf-binary` 返回并可在场景中选择建筑。
 
 ## 协同开发流程
 

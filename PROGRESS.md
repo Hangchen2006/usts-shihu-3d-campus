@@ -323,3 +323,11 @@ Windows、Node 24.21.0、npm 11.19.0。原始日志保留在本机 `.cache/t14/`
 | 本机 `node .cache/t14/subpath.mjs` | PASS。仅开放回环地址的 `/usts-shihu-3d-campus/`，根路径返回 404，子路径 8 文件 HTTP 200，Chrome 载入原件 GLB、选中图书馆。未进行线上验证 |
 
 **NOT RUN**　GitHub 写入与远端验证、网站部署与在线访问、实体移动设备、物理多指、Safari、Firefox、修正后硬件帧率、长时内存及续航、实地通行和无障碍。T07 仍缺授权照片及实测资料，T09 仅西区两段。Codex 待用户确认后核对连接与目标，正常推送并比较分支哈希与可见性，验证通过后才能登记发布。
+
+## 2026-12-28 · Codex · T14 授权后接续
+
+**IN_PROGRESS。** 用户确认账号 Hangchen2006、公开建仓、`main` 推送及 GitHub Pages 部署。自有代码按 `MIT OR Apache-2.0` 双许可，接收者可以任选。以本地复验版 `c4293da843bfe9874c46c4e4fc8e909cfed6ffdf` 为基础。该版通过 `git fsck --full --no-dangling` 和独立本地克隆测试，重建后工作区干净。
+
+匿名 API 遇到限流，浏览器控制不可用，临时 GitHub CLI 没有登录会话。改用支持系统 Git 凭据管理器的 R `gh` 客户端，核实目标账号及写权限，确认不存在同名仓库后新建 [GitHub 公开仓库](https://github.com/Hangchen2006/usts-shihu-3d-campus)。建立 origin 后 `git ls-remote --refs origin` 为空，`git push --dry-run` 通过。客户端工具只在本地使用，不属于应用依赖。
+
+新增 LICENSE.md、LICENSE-MIT、LICENSE-APACHE 和 scripts/notices.ts。更新 package.json、锁文件中的项目许可字段、scripts/audit.ts、scripts/preview.ts、src/components/AboutPanel.tsx、许可和运行说明、任务及交接文档。构建保留两份完整代码许可，数据说明面板可访问源码、衍生数据库和署名。未对地理数据、模型或原始资料另行授权。保留 T13 原 ZIP，新包在隔离目录验证。生产构建、24 项单测和本地预检通过，子路径下 8 文件与本地构建相同。网站分支只准备经审计的静态文件及空 `.nojekyll`。
