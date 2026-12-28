@@ -1,5 +1,13 @@
 # 当前任务交接
 
+## 2026-12-28 · Codex · T14 发布交接 · DONE
+
+已核实[公开源码仓库](https://github.com/Hangchen2006/usts-shihu-3d-campus)及[在线校园](https://hangchen2006.github.io/usts-shihu-3d-campus/)。发布源码为 `main` 的 `6ecc6a4`，站点为 `gh-pages` 的 `d424227`，根目录部署。线上 8 文件与本机构建完全相同，Chrome 桌面和 390×844 触屏模拟通过。构建命令、许可边界、线上与本地结果见 [README](README.md)、[LICENSE](LICENSE.md) 和 [进度日志](PROGRESS.md)。此次发布仅含已核查的 L1 版本。
+
+两个分支独立更新。后续改动应用后，先复核数据许可并重跑自动化测试，再按获准的发布范围更新静态站点及说明。T07、真机、Safari、Firefox、长时资源及实地通行仍待后续核查。T14 本次编辑结束。
+
+---
+
 ## 2026-12-28 · Codex · T14 获授权接续发布
 
 T14 IN_PROGRESS。用户确认在 Hangchen2006 名下新建公开仓库 `usts-shihu-3d-campus`，推送 `main`，部署 GitHub Pages，自有代码采用 MIT 或 Apache-2.0 双许可。接手时本地提交 `c4293da`，工作区干净，未配置远端。Codex 本时段维护 LICENSE 文件、README、许可及部署说明、站点声明、部署配置或独立发布分支、必要的构建检查、TASKS、PROGRESS 和 HANDOFF。验收以授权范围清楚、构建与测试通过、远端公开且哈希一致、线上子路径的网页与模型及声明实际可用为准。

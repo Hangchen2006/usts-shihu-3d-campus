@@ -17,7 +17,7 @@
 | T11 | 光照与材质、画质和移动端优化 | Antigravity | T07,T08 | DONE | 已获用户确认方案 B（豁免 T07）；L1 基线光照/材质/三档画质/移动端优化及 Chrome+Edge 视觉报告完成（docs/visual-qa.md），真机/Safari/Firefox 标明 NOT RUN |
 | T12 | 联合回归、性能及数据质量检查 | Codex | T09,T10,T11 | DONE | 限 L1 本地应用。24 项单测、双浏览器各 8 视口、周边原始数据复核与光影回收短测通过。未验真机和实地通行 |
 | T13 | 文档完善及本地发布包 | Codex | T12 | DONE | `artifacts/shihu-preview.zip` 已含周边山水、三时段、SRC-004/005 及许可。16 个文件核对与阻断外部请求的解压回归通过 |
-| T14 | GitHub 发布及部署 | Codex | T13、用户授权 | IN_PROGRESS | 已确认公开仓库 `Hangchen2006/usts-shihu-3d-campus`、`main` 和 GitHub Pages。验证双许可、远端提交与线上访问后登记结果 |
+| T14 | GitHub 发布及部署 | Codex | T13、用户授权 | DONE | 已发布至[公开仓库](https://github.com/Hangchen2006/usts-shihu-3d-campus)，默认分支 `main`。已核对源码提交 `6ecc6a4` 和站点提交 `d424227`。[GitHub Pages](https://hangchen2006.github.io/usts-shihu-3d-campus/) 8 个文件与构建逐字节一致，桌面及触屏模拟通过。自有代码可任选 MIT 或 Apache-2.0 |
 
 ## 阶段划分
 

@@ -1,5 +1,7 @@
 # 苏州科技大学 · 石湖校区 3D 数字校园
 
+**[打开 3D 校园](https://hangchen2006.github.io/usts-shihu-3d-campus/)** · [数据来源](data/README.md) · [代码许可](LICENSE.md) · [站点软件声明](https://hangchen2006.github.io/usts-shihu-3d-campus/THIRD_PARTY.md)
+
 这是一个非官方的交互式校园三维项目。当前交付范围为 L1 真实轮廓，支持建筑搜索、局部步行路线和第一人称漫游。场景使用石湖校区的 OSM 轮廓，包含 64 栋建筑、51 条道路、湖面、水渠、运动场和少量已绘草地。**没有可用的实测高度、楼层或立面资料。所有体块统一挤出 15 m，仅供示意。** 25 栋有 OSM 名称，39 栋仅有编号，正式名称待校方核对。
 
 [验收清单](docs/acceptance-checklist.md) · [交付报告](docs/release-report.md) · [视觉复核与截图](docs/visual-qa.md)。已验证 Windows 下的 Chrome、Edge 及触屏模拟。真机、Safari、Firefox、长期运行和实地通行未测试。

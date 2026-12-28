@@ -331,3 +331,18 @@ Windows、Node 24.21.0、npm 11.19.0。原始日志保留在本机 `.cache/t14/`
 匿名 API 遇到限流，浏览器控制不可用，临时 GitHub CLI 没有登录会话。改用支持系统 Git 凭据管理器的 R `gh` 客户端，核实目标账号及写权限，确认不存在同名仓库后新建 [GitHub 公开仓库](https://github.com/Hangchen2006/usts-shihu-3d-campus)。建立 origin 后 `git ls-remote --refs origin` 为空，`git push --dry-run` 通过。客户端工具只在本地使用，不属于应用依赖。
 
 新增 LICENSE.md、LICENSE-MIT、LICENSE-APACHE 和 scripts/notices.ts。更新 package.json、锁文件中的项目许可字段、scripts/audit.ts、scripts/preview.ts、src/components/AboutPanel.tsx、许可和运行说明、任务及交接文档。构建保留两份完整代码许可，数据说明面板可访问源码、衍生数据库和署名。未对地理数据、模型或原始资料另行授权。保留 T13 原 ZIP，新包在隔离目录验证。生产构建、24 项单测和本地预检通过，子路径下 8 文件与本地构建相同。网站分支只准备经审计的静态文件及空 `.nojekyll`。
+
+## 2026-12-28 · Codex · T14 已发布并验证
+
+**DONE。** 仅针对已验收的 L1 源码与静态站点。[公开仓库](https://github.com/Hangchen2006/usts-shihu-3d-campus) 默认分支为 `main`。自有代码可选 [MIT 或 Apache-2.0](LICENSE.md)，地理数据、模型和校园原始资料未纳入代码授权。收尾只更新 README、TASKS、PROGRESS、HANDOFF 四份文档，不改站点内容。
+
+| 检查 | 实际结果 |
+|---|---|
+| 源码和提交审查 | `git diff --cached --check`、本地暂存树扫描通过。132 个普通文件，36 张已复核应用截图、1 个无外部资源的 GLB，无额外原始影像、未授权素材或工作缓存。修改双许可与说明面板后，`npm.cmd run build` 通过，8 个文件合计 1476884 字节 |
+| 隔离目录复现 | `git checkout-index` 导出，`npm.cmd ci --offline --no-audit --no-fund` 安装 43 个包，`npm.cmd run generate`、`npm.cmd run build`、`npm.cmd test`、`npm.cmd run audit:local` 全部通过。9 份数据与模型前后一致，8 份构建产物双目录同哈希。单测 24/24 |
+| 双浏览器及本地包 | `npm.cmd run test:browser`、`npm.cmd run test:browser -- --edge` 各 8 视口通过，均为空闲 500 ms 零绘制，中低档缩放 154 / 89，六轮资源回收达标。`npm.cmd run package:preview`、`npm.cmd run test:preview` 在隔离目录通过，16 文件共打包 447375 字节，含新许可。T13 原包另存保留 |
+| GitHub 源码 | `git push -u origin refs/heads/main:refs/heads/main` 成功。发布版本 [6ecc6a43ba891d26603e78e9184a9e19c279f9f9](https://github.com/Hangchen2006/usts-shihu-3d-campus/commit/6ecc6a43ba891d26603e78e9184a9e19c279f9f9)。`git ls-remote --symref` 匿名读取及 GitHub API 核对默认分支、公开可见性与提交通过 |
+| GitHub Pages | `git push -u origin refs/heads/gh-pages:refs/heads/gh-pages` 成功。独立分支 [d424227446ef6dd78bce23f9c311437301e9c7d4](https://github.com/Hangchen2006/usts-shihu-3d-campus/commit/d424227446ef6dd78bce23f9c311437301e9c7d4)，只含 8 文件和空 `.nojekyll`。建站请求返回 409，查询发现站点已在构建。初次首页 404，随后 [Pages 部署](https://github.com/Hangchen2006/usts-shihu-3d-campus/actions/runs/52209972588) 成功，API 确认 `built` 且来源为该提交 |
+| 线上实测 | 本地 Playwright 检查 [Pages 项目路径](https://hangchen2006.github.io/usts-shihu-3d-campus/)，基址 `./`。8 个文件 HTTP 200 且均与本地构建逐字节相同，GLB 返回 `model/gltf-binary`。Chrome 桌面选中图书馆并核对署名与数据入口。390×844 触屏模拟搜索 027、南段路线、跨段不可达、漫游前进及退出通过 |
+
+证据保留在发布机 `.cache/t14/publish/` 和 `artifacts/t14/`，不上传本机日志。移动真机、物理多指、Safari、Firefox、修正后硬件帧率、长时运行、全校导航及实地通行均为 NOT RUN。T07 仍缺授权照片及现场核实。地图服务的适用审核要求须按实际用途另行核对，本次技术验证不代表校方背书或行政审批。
